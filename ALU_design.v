@@ -30,5 +30,5 @@ endgenerate
 arithmeticunit a1(op1_in[0], B[0],sel1, Sel, 0, op1_in[1], c[0], res[0]);
 arithmeticunit a4(op1_in[31], B[31],c[30], Sel, op1_in[30], 0, c[31], res[31]);
 always@(posedge clk)
-res_out=res;
+res_out<=res;
 endmodule
